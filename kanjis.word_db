@@ -520,3 +520,30 @@
 {"base": "友達", "fragments": [{"inner": {"base": "友", "reading": "とも"}, "type": 1}, {"inner": {"base": "達", "reading": "だち"}, "type": 1}]}
 {"base": "星空", "fragments": [{"inner": {"base": "星", "reading": "ほし"}, "type": 1}, {"inner": {"base": "空", "reading": "ぞら"}, "type": 1}]}
 {"base": "自由時間", "fragments": [{"inner": {"base": "自", "reading": "じ"}, "type": 1}, {"inner": {"base": "由", "reading": "ゆう"}, "type": 1}, {"inner": {"base": "時", "reading": "じ"}, "type": 1}, {"inner": {"base": "間", "reading": "かん"}, "type": 1}]}
+{"base": "揺れる", "fragments": [{"inner": {"base": "揺", "reading": "ゆ"}, "type": 1}, {"inner": {"text": "れる"}, "type": 0}]}
+{"base": "水面", "fragments": [{"inner": {"base": "水面", "reading": "みなも"}, "type": 1}]}
+{"base": "深く", "fragments": [{"inner": {"base": "深", "reading": "ふか"}, "type": 1}, {"inner": {"text": "く"}, "type": 0}]}
+{"base": "映って", "fragments": [{"inner": {"base": "映", "reading": "うつ"}, "type": 1}, {"inner": {"text": "って"}, "type": 0}]}
+{"base": "青い", "fragments": [{"inner": {"base": "青", "reading": "あお"}, "type": 1}, {"inner": {"text": "い"}, "type": 0}]}
+{"base": "宇宙", "fragments": [{"inner": {"base": "宇", "reading": "う"}, "type": 1}, {"inner": {"base": "宙", "reading": "ちゅう"}, "type": 1}]}
+{"base": "未来", "fragments": [{"inner": {"base": "未", "reading": "み"}, "type": 1}, {"inner": {"base": "来", "reading": "らい"}, "type": 1}]}
+{"base": "散って", "fragments": [{"inner": {"base": "散", "reading": "ち"}, "type": 1}, {"inner": {"text": "って"}, "type": 0}]}
+{"base": "覚えて", "fragments": [{"inner": {"base": "覚", "reading": "おぼ"}, "type": 1}, {"inner": {"text": "えて"}, "type": 0}]}
+{"base": "季節", "fragments": [{"inner": {"base": "季", "reading": "き"}, "type": 1}, {"inner": {"base": "節", "reading": "せつ"}, "type": 1}]}
+{"base": "運命", "fragments": [{"inner": {"base": "運", "reading": "うん"}, "type": 1}, {"inner": {"base": "命", "reading": "めい"}, "type": 1}]}
+{"base": "紡ぎ", "fragments": [{"inner": {"base": "紡", "reading": "つむ"}, "type": 1}, {"inner": {"text": "ぎ"}, "type": 0}]}
+{"base": "糸", "fragments": [{"inner": {"base": "糸", "reading": "いと"}, "type": 1}]}
+{"base": "続いて", "fragments": [{"inner": {"base": "続", "reading": "つづ"}, "type": 1}, {"inner": {"text": "いて"}, "type": 0}]}
+{"base": "知", "fragments": [{"inner": {"base": "知", "reading": "し"}, "type": 1}]}
+{"base": "喜び", "fragments": [{"inner": {"base": "喜", "reading": "よろこ"}, "type": 1}, {"inner": {"text": "び"}, "type": 0}]}
+{"base": "言葉", "fragments": [{"inner": {"base": "言", "reading": "とこ"}, "type": 1}, {"inner": {"base": "葉", "reading": "ば"}, "type": 1}]}
+{"base": "分かち合う", "fragments": [{"inner": {"base": "分", "reading": "わ"}, "type": 1}, {"inner": {"text": "かち"}, "type": 0}, {"inner": {"base": "合", "reading": "あ"}, "type": 1}, {"inner": {"text": "う"}, "type": 0}]}
+{"base": "扉", "fragments": [{"inner": {"base": "扉", "reading": "とびら"}, "type": 1}]}
+{"base": "開ける", "fragments": [{"inner": {"base": "開", "reading": "あ"}, "type": 1}, {"inner": {"text": "ける"}, "type": 0}]}
+{"base": "綺麗な", "fragments": [{"inner": {"base": "綺", "reading": "き"}, "type": 1}, {"inner": {"base": "麗", "reading": "れい"}, "type": 1}, {"inner": {"text": "な"}, "type": 0}]}
+{"base": "閉じ込めて", "fragments": [{"inner": {"base": "閉", "reading": "と"}, "type": 1}, {"inner": {"text": "じ"}, "type": 0}, {"inner": {"base": "込", "reading": "こ"}, "type": 1}, {"inner": {"text": "めて"}, "type": 0}]}
+{"base": "湖", "fragments": [{"inner": {"base": "湖", "reading": "みずうみ"}, "type": 1}]}
+{"base": "沈めた", "fragments": [{"inner": {"base": "沈", "reading": "しず"}, "type": 1}, {"inner": {"text": "めた"}, "type": 0}]}
+{"base": "星", "fragments": [{"inner": {"base": "星", "reading": "ほし"}, "type": 1}]}
+{"base": "便り", "fragments": [{"inner": {"base": "便", "reading": "たよ"}, "type": 1}, {"inner": {"text": "り"}, "type": 0}]}
+{"base": "綴る", "fragments": [{"inner": {"base": "綴", "reading": "つづ"}, "type": 1}, {"inner": {"text": "る"}, "type": 0}]}
