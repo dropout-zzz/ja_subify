@@ -547,3 +547,33 @@
 {"base": "星", "fragments": [{"inner": {"base": "星", "reading": "ほし"}, "type": 1}]}
 {"base": "便り", "fragments": [{"inner": {"base": "便", "reading": "たよ"}, "type": 1}, {"inner": {"text": "り"}, "type": 0}]}
 {"base": "綴る", "fragments": [{"inner": {"base": "綴", "reading": "つづ"}, "type": 1}, {"inner": {"text": "る"}, "type": 0}]}
+{"base": "願い事", "fragments": [{"inner": {"base": "願", "reading": "ねが"}, "type": 1}, {"inner": {"text": "い"}, "type": 0}, {"inner": {"base": "事", "reading": "ごと"}, "type": 1}]}
+{"base": "頬", "fragments": [{"inner": {"base": "頬", "reading": "ほほ"}, "type": 1}]}
+{"base": "舞う", "fragments": [{"inner": {"base": "舞", "reading": "ま"}, "type": 1}, {"inner": {"text": "う"}, "type": 0}]}
+{"base": "雪", "fragments": [{"inner": {"base": "雪", "reading": "ゆき"}, "type": 1}]}
+{"base": "達", "fragments": [{"inner": {"base": "達", "reading": "たち"}, "type": 1}]}
+{"base": "後悔", "fragments": [{"inner": {"base": "後", "reading": "こう"}, "type": 1}, {"inner": {"base": "悔", "reading": "かい"}, "type": 1}]}
+{"base": "過去", "fragments": [{"inner": {"base": "過", "reading": "か"}, "type": 1}, {"inner": {"base": "去", "reading": "こ"}, "type": 1}]}
+{"base": "結ぶ", "fragments": [{"inner": {"base": "結", "reading": "むす"}, "type": 1}, {"inner": {"text": "ぶ"}, "type": 0}]}
+{"base": "北風", "fragments": [{"inner": {"base": "北", "reading": "きた"}, "type": 1}, {"inner": {"base": "風", "reading": "かぜ"}, "type": 1}]}
+{"base": "触れて", "fragments": [{"inner": {"base": "触", "reading": "ふ"}, "type": 1}, {"inner": {"text": "れて"}, "type": 0}]}
+{"base": "溶ける", "fragments": [{"inner": {"base": "溶", "reading": "と"}, "type": 1}, {"inner": {"text": "ける"}, "type": 0}]}
+{"base": "淋", "fragments": [{"inner": {"base": "淋", "reading": "さみ"}, "type": 1}]}
+{"base": "重ねて", "fragments": [{"inner": {"base": "重", "reading": "かさ"}, "type": 1}, {"inner": {"text": "ねて"}, "type": 0}]}
+{"base": "冬空", "fragments": [{"inner": {"base": "冬", "reading": "ふゆ"}, "type": 1}, {"inner": {"base": "空", "reading": "ぞら"}, "type": 1}]}
+{"base": "優", "fragments": [{"inner": {"base": "優", "reading": "やさ"}, "type": 1}]}
+{"base": "瞳", "fragments": [{"inner": {"base": "瞳", "reading": "ひとみ"}, "type": 1}]}
+{"base": "越えて", "fragments": [{"inner": {"base": "越", "reading": "こ"}, "type": 1}, {"inner": {"text": "えて"}, "type": 0}]}
+{"base": "指", "fragments": [{"inner": {"base": "指", "reading": "ゆび"}, "type": 1}]}
+{"base": "伝", "fragments": [{"inner": {"base": "伝", "reading": "つた"}, "type": 1}]}
+{"base": "指した", "fragments": [{"inner": {"base": "指", "reading": "さ"}, "type": 1}, {"inner": {"text": "した"}, "type": 0}]}
+{"base": "光る", "fragments": [{"inner": {"base": "光", "reading": "ひか"}, "type": 1}, {"inner": {"text": "る"}, "type": 0}]}
+{"base": "一番星", "fragments": [{"inner": {"base": "一", "reading": "いち"}, "type": 1}, {"inner": {"base": "番", "reading": "ばん"}, "type": 1}, {"inner": {"base": "星", "reading": "ぼし"}, "type": 1}]}
+{"base": "描", "fragments": [{"inner": {"base": "描", "reading": "か"}, "type": 1}]}
+{"base": "集", "fragments": [{"inner": {"base": "集", "reading": "あつ"}, "type": 1}]}
+{"base": "星座", "fragments": [{"inner": {"base": "星", "reading": "せい"}, "type": 1}, {"inner": {"base": "座", "reading": "ざ"}, "type": 1}]}
+{"base": "隙間", "fragments": [{"inner": {"base": "隙", "reading": "すき"}, "type": 1}, {"inner": {"base": "間", "reading": "ま"}, "type": 1}]}
+{"base": "通る", "fragments": [{"inner": {"base": "通", "reading": "とお"}, "type": 1}, {"inner": {"text": "る"}, "type": 0}]}
+{"base": "叶", "fragments": [{"inner": {"base": "叶", "reading": "かな"}, "type": 1}]}
+{"base": "景色", "fragments": [{"inner": {"base": "景", "reading": "け"}, "type": 1}, {"inner": {"base": "色", "reading": "しき"}, "type": 1}]}
+{"base": "約束", "fragments": [{"inner": {"base": "約", "reading": "やく"}, "type": 1}, {"inner": {"base": "束", "reading": "そく"}, "type": 1}]}
