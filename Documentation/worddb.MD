@@ -171,7 +171,7 @@ this object contains:
 
 this correspond to the `FragmentIgnore` class in Python.
 
-`text` is part of the word that has no label, for example it's written as Hiragana/Katakana in the original word or is an [Okurigana](https://ja.wikipedia.org/wiki/%E9%80%81%E3%82%8A%E3%81%8C%E3%81%AA).
+`text` is part of the word that has no label, for example it's written as Hiragana/Katakana in the original word or is [Okurigana](https://ja.wikipedia.org/wiki/%E9%80%81%E3%82%8A%E3%81%8C%E3%81%AA).
 
 #### "kanji characters" fragment object
 
