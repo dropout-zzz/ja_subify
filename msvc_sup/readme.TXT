@@ -19,7 +19,3 @@ the source code for Fontconfig can be found at:
 https://github.com/dropout-zzz/fontconfig
 
 (sources codes for other libraries are not special and can be found on Internet.)
-
-for more information, if you want to build these yourself,
- reading this Gist writeup should help:
-https://gist.github.com/dropout-zzz/5711fc0e4a487200ed7f7916b03bb5e1

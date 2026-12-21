@@ -51,10 +51,6 @@ To delete labels in editor, right click a line and select "Return to unfinished"
 
 Git is recommended if you want to manage revisions of your files.
 
-## Support
-
-Contact via https://t.me/+Ar9L2FU3kF1lNzY0
-
 ## License
 
 ja_subify is *free software*.
