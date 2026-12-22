@@ -701,3 +701,22 @@
 {"base": "締め付け", "fragments": [{"inner": {"base": "締", "reading": "し"}, "type": 1}, {"inner": {"text": "め"}, "type": 0}, {"inner": {"base": "付", "reading": "つ"}, "type": 1}, {"inner": {"text": "け"}, "type": 0}]}
 {"base": "湧き上がって", "fragments": [{"inner": {"base": "湧", "reading": "わ"}, "type": 1}, {"inner": {"text": "き"}, "type": 0}, {"inner": {"base": "上", "reading": "あ"}, "type": 1}, {"inner": {"text": "がって"}, "type": 0}]}
 {"base": "田舎町", "fragments": [{"inner": {"base": "田舎", "reading": "いなか"}, "type": 1}, {"inner": {"base": "町", "reading": "まち"}, "type": 1}]}
+{"base": "主題歌", "fragments": [{"inner": {"base": "主", "reading": "しゅ"}, "type": 1}, {"inner": {"base": "題", "reading": "だい"}, "type": 1}, {"inner": {"base": "歌", "reading": "か"}, "type": 1}]}
+{"base": "製作", "fragments": [{"inner": {"base": "製", "reading": "せい"}, "type": 1}, {"inner": {"base": "作", "reading": "さく"}, "type": 1}]}
+{"base": "観光協会", "fragments": [{"inner": {"base": "観", "reading": "かん"}, "type": 1}, {"inner": {"base": "光", "reading": "こう"}, "type": 1}, {"inner": {"base": "協", "reading": "きょう"}, "type": 1}, {"inner": {"base": "会", "reading": "かい"}, "type": 1}]}
+{"base": "本舗", "fragments": [{"inner": {"base": "本", "reading": "ほん"}, "type": 1}, {"inner": {"base": "舗", "reading": "ぽ"}, "type": 1}]}
+{"base": "御殿", "fragments": [{"inner": {"base": "御", "reading": "ご"}, "type": 1}, {"inner": {"base": "殿", "reading": "てん"}, "type": 1}]}
+{"base": "名物", "fragments": [{"inner": {"base": "名", "reading": "めい"}, "type": 1}, {"inner": {"base": "物", "reading": "ぶつ"}, "type": 1}]}
+{"base": "温泉", "fragments": [{"inner": {"base": "温", "reading": "おん"}, "type": 1}, {"inner": {"base": "泉", "reading": "せん"}, "type": 1}]}
+{"base": "円", "fragments": [{"inner": {"base": "円", "reading": "えん"}, "type": 1}]}
+{"base": "分", "fragments": [{"inner": {"base": "分", "reading": "ぷん"}, "type": 1}]}
+{"base": "台所", "fragments": [{"inner": {"base": "台", "reading": "だい"}, "type": 1}, {"inner": {"base": "所", "reading": "どころ"}, "type": 1}]}
+{"base": "引越", "fragments": [{"inner": {"base": "引", "reading": "ひっ"}, "type": 1}, {"inner": {"base": "越", "reading": "こし"}, "type": 1}]}
+{"base": "天体", "fragments": [{"inner": {"base": "天", "reading": "てん"}, "type": 1}, {"inner": {"base": "体", "reading": "たい"}, "type": 1}]}
+{"base": "中島", "fragments": [{"inner": {"base": "中", "reading": "なか"}, "type": 1}, {"inner": {"base": "島", "reading": "じま"}, "type": 1}]}
+{"base": "北海道", "fragments": [{"inner": {"base": "北", "reading": "ほっ"}, "type": 1}, {"inner": {"base": "海", "reading": "かい"}, "type": 1}, {"inner": {"base": "道", "reading": "どう"}, "type": 1}]}
+{"base": "立入禁止", "fragments": [{"inner": {"base": "立", "reading": "たち"}, "type": 1}, {"inner": {"base": "入", "reading": "いり"}, "type": 1}, {"inner": {"base": "禁", "reading": "きん"}, "type": 1}, {"inner": {"base": "止", "reading": "し"}, "type": 1}]}
+{"base": "経由", "fragments": [{"inner": {"base": "経", "reading": "けい"}, "type": 1}, {"inner": {"base": "由", "reading": "ゆう"}, "type": 1}]}
+{"base": "運賃", "fragments": [{"inner": {"base": "運", "reading": "うん"}, "type": 1}, {"inner": {"base": "賃", "reading": "ちん"}, "type": 1}]}
+{"base": "星屑", "fragments": [{"inner": {"base": "星", "reading": "ほし"}, "type": 1}, {"inner": {"base": "屑", "reading": "くず"}, "type": 1}]}
+{"base": "所要時間", "fragments": [{"inner": {"base": "所", "reading": "しょ"}, "type": 1}, {"inner": {"base": "要", "reading": "よう"}, "type": 1}, {"inner": {"base": "時", "reading": "じ"}, "type": 1}, {"inner": {"base": "間", "reading": "かん"}, "type": 1}]}
