@@ -18,6 +18,12 @@ import html
 from loan_word_db import load_loan_words, LoanWordList
 from normal_word_db import load_normal_words, NormalWordList
 
+def _format_ts(ts: int) -> str:
+  tmp, ms = divmod(ts, 1000)
+  tmp, secs = divmod(tmp, 60)
+  hrs, mins = divmod(tmp, 60)
+  return f'{hrs:02}:{mins:02}:{secs:02},{ms:03}'
+
 def main():
   ap = ArgumentParser()
 
@@ -27,6 +33,10 @@ def main():
   ap.add_argument('--word-blacklist', '-w')
   ap.add_argument('--no-labeling', '-n', action='store_true', help='disable all furigana')
   ap.add_argument('--no-loans', '-L', action='store_true')
+
+  ap.add_argument('--timestamps', action='store_true')
+  ap.add_argument('--timestamp-interval', type=int, default=10 * 1000,
+                  help='minimum gap to display timestamp in milliseconds')
 
   args = ap.parse_args()
 
@@ -48,11 +58,21 @@ def main():
   print('<meta charset="utf-8"/>', file=args.html_file)
   print('<meta name="viewport" content="width=device-width"/>', file=args.html_file)
   print('<meta name="color-scheme" content="light dark"/>', file=args.html_file)
+  if args.timestamps:
+    print('<style>.animecho-ts { font-size: 50%; font-weight: bold; color: purple; font-family: sans-serif; }</style>', file=args.html_file)
   print('</head>', file=args.html_file)
   print('<body style="font-size: 200%; font-family: serif; margin: 1rem;">', file=args.html_file)
 
+  last_start = -args.timestamp_interval
+
   for line in af.lines:
     args.html_file.write('<p>')
+
+    if args.timestamps:
+      if (line.start_time - last_start) > args.timestamp_interval:
+        args.html_file.write(f'<div class="animecho-ts">{_format_ts(line.start_time)}</div>')
+
+      last_start = line.start_time
 
     for annotation in line.fragments:
       if isinstance(annotation.inner, PlainAnnotation):
